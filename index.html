@@ -14,6 +14,26 @@
 
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="canonical" href="/">
+
+  <!-- gallery styles -->
+  <style>
+    .dsi-gallery{columns:3 220px; column-gap:14px; margin-top:1.2rem}
+    .dsi-gallery figure{break-inside:avoid; margin:0 0 14px; position:relative; overflow:hidden; cursor:zoom-in; background:#f3f1ec}
+    .dsi-gallery img{width:100%!important; max-width:100%!important; height:auto; display:block; margin:0!important; transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s; filter:saturate(.92)}
+    .dsi-gallery figure:hover img{transform:scale(1.04); filter:saturate(1.05)}
+    .dsi-gallery figcaption{position:absolute; left:0; right:0; bottom:0; padding:28px 12px 10px; font-family:"Source Code Pro",Consolas,monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:#fff;
+      background:linear-gradient(transparent,rgba(0,0,0,.45)); opacity:0; transform:translateY(6px); transition:all .4s}
+    .dsi-gallery figure:hover figcaption{opacity:1; transform:none}
+    .dsi-gallery.paint figure{background:#fff; padding:10px; border:1px solid #e8e8e8; box-shadow:0 12px 28px -20px rgba(0,0,0,.35)}
+    .dsi-lb{position:fixed; inset:0; z-index:9999; background:rgba(250,250,250,.94); display:none; align-items:center; justify-content:center; padding:5vh 6vw; cursor:zoom-out}
+    .dsi-lb.on{display:flex}
+    .dsi-lb img{max-width:100%; max-height:84vh; box-shadow:0 30px 70px -30px rgba(0,0,0,.5)}
+    .dsi-lb .cap{position:absolute; bottom:3vh; left:0; right:0; text-align:center; font-family:"Source Code Pro",Consolas,monospace; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:#424242}
+    .dsi-lb button{position:absolute; top:50%; transform:translateY(-50%); background:none; border:none; font-size:28px; color:#424242; cursor:pointer; padding:20px}
+    .dsi-lb button:hover{color:#00369f}
+    .dsi-lb .prev{left:1vw} .dsi-lb .next{right:1vw}
+    @media (max-width:640px){.dsi-gallery{columns:2 140px}}
+  </style>
 </head>
 
 
@@ -358,121 +378,71 @@ Artificial Intelligence (HHAI) 2022 [<a href="https://arxiv.org/abs/2205.13229">
 </div>
 		
 <div class="news">
-<h2>paintings</h2>	
-    <img class="one" src="assets/img/painting/IMG_5401.jpg" alt=""/>
-
-    <img class="one" src="assets/img/painting/jds9w.png" alt=""/>
-
-    <img class="one" src="assets/img/painting/GNKfFNJWYAA0AYq.jpeg" alt=""/>
-
-    <img class="one" src="assets/img/painting/GNIkpH9XYAAeFTd.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/F9EISdQXUAAmEtX.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/Fmw18RKXEAAWe76.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/FtWX59SWcAAKOUL.jpeg" alt=""/>
-
-    <img class="one" src="assets/img/painting/GBAYUFcX0AAaWOl.jpeg" alt=""/>
-    
-    <img class="one" src="assets/img/painting/1.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/2.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/3.jpeg" alt=""/>
-	
-    <img class="one" src="assets/img/painting/4.jpeg" alt=""/>
-
+<h2>paintings</h2>
+  <div class="dsi-gallery paint">
+    <figure data-cap=""><img src="assets/img/painting/IMG_5401.jpg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/jds9w.png" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/GNKfFNJWYAA0AYq.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/GNIkpH9XYAAeFTd.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/F9EISdQXUAAmEtX.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/Fmw18RKXEAAWe76.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/FtWX59SWcAAKOUL.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/GBAYUFcX0AAaWOl.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/1.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/2.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/3.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+    <figure data-cap=""><img src="assets/img/painting/4.jpeg" alt="Painting" loading="lazy" decoding="async"></figure>
+  </div>
 </div>
 
 	
 	      
 <div class="news">
-<h2>photography</h2>	
-
-    <img class="one" src="a1.jpg" alt="utrecht" />
-	
-    <img class="one" src="a2.jpg" alt="gonen"  />
-	
-    <img class="one" src="a3.jpg" alt="cologne" />	
- 
-    <img class="one" src="a4.jpg" alt="utrecht"  />
-
-    <img class="one" src="a5.jpg" alt="ghent" />
-
-    <img class="one" src="a6.jpg" alt="ghent"  />
-
-    <img class="one" src="a7.jpg" alt="athens" />
-
-    <img class="one" src="a8.jpg" alt="kendricklamar"  />
-
-    <img class="one" src="a9.jpg" alt="leuven" />
-
-    <img class="one" src="a10.jpg" alt="theweeknd"  />
-
-    <img class="one" src="a11.jpg" alt="milan" />
- 
-    <img class="one" src="a12.jpg" alt="leuven"  />
-	
-    <img class="one" src="b2.jpg" alt="leiden"  />
-	
-    <img class="one" src="b3.jpg" alt="athens" />	
- 
-    <img class="one" src="b4.jpg" alt="kendricklamar"  />
-
-    <img class="one" src="b5.jpg" alt="leuven" />
-
-    <img class="one" src="b6.jpg" alt="leuven"  />
-
-    <img class="one" src="b7.jpg" alt="oxford" />
-
-    <img class="one" src="b8.jpg" alt="athens"  />
-
-    <img class="one" src="b9.jpg" alt="milan" />
-
-    <img class="one" src="b10.jpg" alt="beyoglu"  />
-
-    <img class="one" src="b11.jpg" alt="amsterdam" />
- 
-    <img class="one" src="b12.jpg" alt="leuven"  />
-	
-    <img class="one" src="1.jpg" alt="galata" />
-	
-    <img class="one" src="2.jpg" alt="haydarpasa"  />
-	
-    <img class="one" src="3.jpg" alt="kabataserkek" />	
- 
-    <img class="one" src="4.jpg" alt="kabataserkek"  />
-
-    <img class="one" src="5.jpg" alt="pamukkale" />
-
-    <img class="one" src="6.jpg" alt="antalya"  />
-
-    <img class="one" src="7.jpg" alt="istanbul" />
-
-    <img class="one" src="8.jpg" alt="bodrum"  />
-
-    <img class="one" src="9.jpg" alt="gonen" />
-
-    <img class="one" src="10.jpg" alt="istanbul"  />
-
-    <img class="one" src="11.jpg" alt="kabataserkek" />
- 
-    <img class="one" src="12.jpg" alt="antalya"  />
-
-    <img class="one" src="13.jpg" alt="uskudar"  />
-
-    <img class="one" src="14.jpg" alt="besiktas"  />
-
-    <img class="one" src="15.jpg" alt="istanbul"  />
- 
-    <img class="one" src="16.jpg" alt="venice"  />
- 
-    <img class="one" src="17.jpg" alt="haydarpasa"  />
-
-    <img class="one" src="18.jpg" alt="istanbul"  />
-
-    <img class="one" src="19.jpg" alt="kabataserkek" />
+<h2>photography</h2>
+  <div class="dsi-gallery photo">
+    <figure data-cap="Utrecht"><img src="a1.jpg" alt="Utrecht" loading="lazy" decoding="async"><figcaption>Utrecht</figcaption></figure>
+    <figure data-cap="Gönen"><img src="a2.jpg" alt="Gönen" loading="lazy" decoding="async"><figcaption>Gönen</figcaption></figure>
+    <figure data-cap="Cologne"><img src="a3.jpg" alt="Cologne" loading="lazy" decoding="async"><figcaption>Cologne</figcaption></figure>
+    <figure data-cap="Utrecht"><img src="a4.jpg" alt="Utrecht" loading="lazy" decoding="async"><figcaption>Utrecht</figcaption></figure>
+    <figure data-cap="Ghent"><img src="a5.jpg" alt="Ghent" loading="lazy" decoding="async"><figcaption>Ghent</figcaption></figure>
+    <figure data-cap="Ghent"><img src="a6.jpg" alt="Ghent" loading="lazy" decoding="async"><figcaption>Ghent</figcaption></figure>
+    <figure data-cap="Athens"><img src="a7.jpg" alt="Athens" loading="lazy" decoding="async"><figcaption>Athens</figcaption></figure>
+    <figure data-cap="Kendrick Lamar"><img src="a8.jpg" alt="Kendrick Lamar" loading="lazy" decoding="async"><figcaption>Kendrick Lamar</figcaption></figure>
+    <figure data-cap="Leuven"><img src="a9.jpg" alt="Leuven" loading="lazy" decoding="async"><figcaption>Leuven</figcaption></figure>
+    <figure data-cap="The Weeknd"><img src="a10.jpg" alt="The Weeknd" loading="lazy" decoding="async"><figcaption>The Weeknd</figcaption></figure>
+    <figure data-cap="Milan"><img src="a11.jpg" alt="Milan" loading="lazy" decoding="async"><figcaption>Milan</figcaption></figure>
+    <figure data-cap="Leuven"><img src="a12.jpg" alt="Leuven" loading="lazy" decoding="async"><figcaption>Leuven</figcaption></figure>
+    <figure data-cap="Leiden"><img src="b2.jpg" alt="Leiden" loading="lazy" decoding="async"><figcaption>Leiden</figcaption></figure>
+    <figure data-cap="Athens"><img src="b3.jpg" alt="Athens" loading="lazy" decoding="async"><figcaption>Athens</figcaption></figure>
+    <figure data-cap="Kendrick Lamar"><img src="b4.jpg" alt="Kendrick Lamar" loading="lazy" decoding="async"><figcaption>Kendrick Lamar</figcaption></figure>
+    <figure data-cap="Leuven"><img src="b5.jpg" alt="Leuven" loading="lazy" decoding="async"><figcaption>Leuven</figcaption></figure>
+    <figure data-cap="Leuven"><img src="b6.jpg" alt="Leuven" loading="lazy" decoding="async"><figcaption>Leuven</figcaption></figure>
+    <figure data-cap="Oxford"><img src="b7.jpg" alt="Oxford" loading="lazy" decoding="async"><figcaption>Oxford</figcaption></figure>
+    <figure data-cap="Athens"><img src="b8.jpg" alt="Athens" loading="lazy" decoding="async"><figcaption>Athens</figcaption></figure>
+    <figure data-cap="Milan"><img src="b9.jpg" alt="Milan" loading="lazy" decoding="async"><figcaption>Milan</figcaption></figure>
+    <figure data-cap="Beyoğlu"><img src="b10.jpg" alt="Beyoğlu" loading="lazy" decoding="async"><figcaption>Beyoğlu</figcaption></figure>
+    <figure data-cap="Amsterdam"><img src="b11.jpg" alt="Amsterdam" loading="lazy" decoding="async"><figcaption>Amsterdam</figcaption></figure>
+    <figure data-cap="Leuven"><img src="b12.jpg" alt="Leuven" loading="lazy" decoding="async"><figcaption>Leuven</figcaption></figure>
+    <figure data-cap="Galata"><img src="1.jpg" alt="Galata" loading="lazy" decoding="async"><figcaption>Galata</figcaption></figure>
+    <figure data-cap="Haydarpaşa"><img src="2.jpg" alt="Haydarpaşa" loading="lazy" decoding="async"><figcaption>Haydarpaşa</figcaption></figure>
+    <figure data-cap="Kabataş"><img src="3.jpg" alt="Kabataş" loading="lazy" decoding="async"><figcaption>Kabataş</figcaption></figure>
+    <figure data-cap="Kabataş"><img src="4.jpg" alt="Kabataş" loading="lazy" decoding="async"><figcaption>Kabataş</figcaption></figure>
+    <figure data-cap="Pamukkale"><img src="5.jpg" alt="Pamukkale" loading="lazy" decoding="async"><figcaption>Pamukkale</figcaption></figure>
+    <figure data-cap="Antalya"><img src="6.jpg" alt="Antalya" loading="lazy" decoding="async"><figcaption>Antalya</figcaption></figure>
+    <figure data-cap="İstanbul"><img src="7.jpg" alt="İstanbul" loading="lazy" decoding="async"><figcaption>İstanbul</figcaption></figure>
+    <figure data-cap="Bodrum"><img src="8.jpg" alt="Bodrum" loading="lazy" decoding="async"><figcaption>Bodrum</figcaption></figure>
+    <figure data-cap="Gönen"><img src="9.jpg" alt="Gönen" loading="lazy" decoding="async"><figcaption>Gönen</figcaption></figure>
+    <figure data-cap="İstanbul"><img src="10.jpg" alt="İstanbul" loading="lazy" decoding="async"><figcaption>İstanbul</figcaption></figure>
+    <figure data-cap="Kabataş"><img src="11.jpg" alt="Kabataş" loading="lazy" decoding="async"><figcaption>Kabataş</figcaption></figure>
+    <figure data-cap="Antalya"><img src="12.jpg" alt="Antalya" loading="lazy" decoding="async"><figcaption>Antalya</figcaption></figure>
+    <figure data-cap="Üsküdar"><img src="13.jpg" alt="Üsküdar" loading="lazy" decoding="async"><figcaption>Üsküdar</figcaption></figure>
+    <figure data-cap="Beşiktaş"><img src="14.jpg" alt="Beşiktaş" loading="lazy" decoding="async"><figcaption>Beşiktaş</figcaption></figure>
+    <figure data-cap="İstanbul"><img src="15.jpg" alt="İstanbul" loading="lazy" decoding="async"><figcaption>İstanbul</figcaption></figure>
+    <figure data-cap="Venice"><img src="16.jpg" alt="Venice" loading="lazy" decoding="async"><figcaption>Venice</figcaption></figure>
+    <figure data-cap="Haydarpaşa"><img src="17.jpg" alt="Haydarpaşa" loading="lazy" decoding="async"><figcaption>Haydarpaşa</figcaption></figure>
+    <figure data-cap="İstanbul"><img src="18.jpg" alt="İstanbul" loading="lazy" decoding="async"><figcaption>İstanbul</figcaption></figure>
+    <figure data-cap="Kabataş"><img src="19.jpg" alt="Kabataş" loading="lazy" decoding="async"><figcaption>Kabataş</figcaption></figure>
+  </div>
 </div>
 	
 </div>  
@@ -522,6 +492,25 @@ m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
 ga('create', 'UA-99599995-2', 'auto');
 ga('send', 'pageview');
 </script>
+
+
+  <div class="dsi-lb" id="dsi-lb"><button class="prev" aria-label="Previous">&larr;</button><img alt=""><button class="next" aria-label="Next">&rarr;</button><div class="cap"></div></div>
+<script>
+(function(){
+  var lb=document.getElementById('dsi-lb'), im=lb.querySelector('img'), cap=lb.querySelector('.cap'), set=[], i=0;
+  function show(){ var f=set[i]; im.src=f.querySelector('img').src; cap.textContent=f.getAttribute('data-cap')||''; }
+  function step(d){ i=(i+d+set.length)%set.length; show(); }
+  [].forEach.call(document.querySelectorAll('.dsi-gallery figure'), function(f){
+    f.addEventListener('click', function(){ set=[].slice.call(f.parentNode.querySelectorAll('figure')); i=set.indexOf(f); show(); lb.classList.add('on'); });
+  });
+  lb.querySelector('.prev').onclick=function(e){ e.stopPropagation(); step(-1); };
+  lb.querySelector('.next').onclick=function(e){ e.stopPropagation(); step(1); };
+  lb.onclick=function(){ lb.classList.remove('on'); };
+  document.addEventListener('keydown', function(e){ if(!lb.classList.contains('on')) return;
+    if(e.key==='Escape') lb.classList.remove('on'); if(e.key==='ArrowRight') step(1); if(e.key==='ArrowLeft') step(-1); });
+})();
+</script>
+
 
 
   </body>
